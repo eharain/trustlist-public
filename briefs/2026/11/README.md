@@ -11,6 +11,7 @@ permalink: /briefs/2026/11/
 
 Every TrustList daily brief for November 2026, newest first.
 
+- [Monday 30 November 2026](2026-11-30.md) <span class="meta">3 stories: Rankings, News, Security advisories, Robotics &amp; Automation</span>
 - [Sunday 29 November 2026](2026-11-29.md) <span class="meta">3 stories: Rankings, Security advisories, Modern Cars</span>
 - [Saturday 28 November 2026](2026-11-28.md) <span class="meta">3 stories: Rankings, Security advisories, News, Funding news</span>
 - [Friday 27 November 2026](2026-11-27.md) <span class="meta">3 stories: Rankings, News, Robotics &amp; Automation</span>
