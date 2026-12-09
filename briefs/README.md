@@ -12,6 +12,7 @@ A short summary of what [TrustList](https://trustlist.uk) published each day: ne
 
 ## Latest
 
+- [Wednesday 9 December 2026](2026/12/2026-12-09.md) <span class="meta">8 stories: Rankings, Security advisories, News, Funding news, HR News, Business news</span>
 - [Tuesday 8 December 2026](2026/12/2026-12-08.md) <span class="meta">17 stories: Rankings, Security advisories, News, Business news, Funding news, Robotics &amp; Automation</span>
 - [Sunday 6 December 2026](2026/12/2026-12-06.md) <span class="meta">13 stories: Rankings, Security advisories, News, Business news, Funding news, Modern Cars</span>
 - [Saturday 5 December 2026](2026/12/2026-12-05.md) <span class="meta">3 stories: Rankings, News, Autonomous Vehicles &amp; Mobility, Security advisories</span>
@@ -41,10 +42,9 @@ A short summary of what [TrustList](https://trustlist.uk) published each day: ne
 - [Tuesday 10 November 2026](2026/11/2026-11-10.md) <span class="meta">40 stories: Rankings, Security advisories, Funding news, News, Modern Cars, Autonomous Vehicles &amp; Mobility, Mergers &amp; Acquisitions, HR News</span>
 - [Monday 9 November 2026](2026/11/2026-11-09.md) <span class="meta">24 stories: Rankings, Autonomous Vehicles &amp; Mobility, Funding news, News, Security advisories, Robotics &amp; Automation, Modern Cars</span>
 - [Sunday 8 November 2026](2026/11/2026-11-08.md) <span class="meta">7 stories: Rankings, News, Modern Cars, Robotics &amp; Automation</span>
-- [Saturday 7 November 2026](2026/11/2026-11-07.md) <span class="meta">44 stories: Rankings, Security advisories, News, HR News, Business news, Funding news, Robotics &amp; Automation, Modern Cars, Autonomous Vehicles &amp; Mobility</span>
 
 ## By month
 
-- [December 2026](2026/12/README.md) <span class="meta">7 briefs, 45 stories</span>
+- [December 2026](2026/12/README.md) <span class="meta">8 briefs, 53 stories</span>
 - [November 2026](2026/11/README.md) <span class="meta">29 briefs, 505 stories</span>
 - [October 2026](2026/10/README.md) <span class="meta">27 briefs, 712 stories</span>
