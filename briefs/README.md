@@ -12,6 +12,7 @@ A short summary of what [TrustList](https://trustlist.uk) published each day: ne
 
 ## Latest
 
+- [Friday 11 December 2026](2026/12/2026-12-11.md) <span class="meta">15 stories: Rankings, Security advisories, News, Business news, Funding news</span>
 - [Thursday 10 December 2026](2026/12/2026-12-10.md) <span class="meta">11 stories: Rankings, Security advisories, Autonomous Vehicles &amp; Mobility, Modern Cars, Business news, Funding news</span>
 - [Wednesday 9 December 2026](2026/12/2026-12-09.md) <span class="meta">8 stories: Rankings, Security advisories, News, Funding news, HR News, Business news</span>
 - [Tuesday 8 December 2026](2026/12/2026-12-08.md) <span class="meta">17 stories: Rankings, Security advisories, News, Business news, Funding news, Robotics &amp; Automation</span>
@@ -41,10 +42,9 @@ A short summary of what [TrustList](https://trustlist.uk) published each day: ne
 - [Thursday 12 November 2026](2026/11/2026-11-12.md) <span class="meta">18 stories: Rankings, Security advisories, News, Funding news</span>
 - [Wednesday 11 November 2026](2026/11/2026-11-11.md) <span class="meta">20 stories: Rankings, News, Modern Cars, Robotics &amp; Automation, Security advisories, Funding news, Blog, Business news</span>
 - [Tuesday 10 November 2026](2026/11/2026-11-10.md) <span class="meta">40 stories: Rankings, Security advisories, Funding news, News, Modern Cars, Autonomous Vehicles &amp; Mobility, Mergers &amp; Acquisitions, HR News</span>
-- [Monday 9 November 2026](2026/11/2026-11-09.md) <span class="meta">24 stories: Rankings, Autonomous Vehicles &amp; Mobility, Funding news, News, Security advisories, Robotics &amp; Automation, Modern Cars</span>
 
 ## By month
 
-- [December 2026](2026/12/README.md) <span class="meta">9 briefs, 64 stories</span>
+- [December 2026](2026/12/README.md) <span class="meta">10 briefs, 79 stories</span>
 - [November 2026](2026/11/README.md) <span class="meta">29 briefs, 505 stories</span>
 - [October 2026](2026/10/README.md) <span class="meta">27 briefs, 712 stories</span>
