@@ -11,6 +11,7 @@ permalink: /briefs/2026/12/
 
 Every TrustList daily brief for December 2026, newest first.
 
+- [Saturday 26 December 2026](2026-12-26.md) <span class="meta">19 stories: Rankings, Security advisories, Business news, News, Autonomous Vehicles &amp; Mobility, HR News, Robotics &amp; Automation</span>
 - [Friday 25 December 2026](2026-12-25.md) <span class="meta">22 stories: Rankings, Business news, Security advisories, News, HR News, Autonomous Vehicles &amp; Mobility</span>
 - [Thursday 24 December 2026](2026-12-24.md) <span class="meta">16 stories: Rankings, HR News, Security advisories, News</span>
 - [Wednesday 23 December 2026](2026-12-23.md) <span class="meta">28 stories: Rankings, News, Mergers &amp; Acquisitions, Robotics &amp; Automation, Modern Cars, HR News, Funding news, Security advisories</span>
