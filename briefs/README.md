@@ -12,6 +12,7 @@ A short summary of what [TrustList](https://trustlist.uk) published each day: ne
 
 ## Latest
 
+- [Friday 1 January 2027](2027/01/2027-01-01.md) <span class="meta">30 stories: Rankings, Security advisories, News, Robotics &amp; Automation, Business news, HR News, Mergers &amp; Acquisitions, Modern Cars</span>
 - [Thursday 31 December 2026](2026/12/2026-12-31.md) <span class="meta">27 stories: Rankings, News, Security advisories, HR News, Business news, Mergers &amp; Acquisitions</span>
 - [Wednesday 30 December 2026](2026/12/2026-12-30.md) <span class="meta">18 stories: Rankings, Security advisories, News, Autonomous Vehicles &amp; Mobility, Business news, HR News</span>
 - [Tuesday 29 December 2026](2026/12/2026-12-29.md) <span class="meta">28 stories: Rankings, Security advisories, Business news, News, HR News, Funding news</span>
@@ -41,10 +42,10 @@ A short summary of what [TrustList](https://trustlist.uk) published each day: ne
 - [Wednesday 2 December 2026](2026/12/2026-12-02.md) <span class="meta">3 stories: Rankings, Security advisories, Funding news</span>
 - [Tuesday 1 December 2026](2026/12/2026-12-01.md) <span class="meta">3 stories: Rankings, Business news, News, Robotics &amp; Automation</span>
 - [Monday 30 November 2026](2026/11/2026-11-30.md) <span class="meta">3 stories: Rankings, News, Security advisories, Robotics &amp; Automation</span>
-- [Sunday 29 November 2026](2026/11/2026-11-29.md) <span class="meta">3 stories: Rankings, Security advisories, Modern Cars</span>
 
 ## By month
 
+- [January 2027](2027/01/README.md) <span class="meta">1 brief, 30 stories</span>
 - [December 2026](2026/12/README.md) <span class="meta">28 briefs, 417 stories</span>
 - [November 2026](2026/11/README.md) <span class="meta">29 briefs, 505 stories</span>
 - [October 2026](2026/10/README.md) <span class="meta">27 briefs, 712 stories</span>
